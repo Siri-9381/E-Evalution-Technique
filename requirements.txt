@@ -1,0 +1,8 @@
+pip install Flask==1.1.4
+pip install Werkzeug==1.0.1
+pip install Jinja2==2.11.3
+pip install mysql-connector-python==8.0.29
+pip install PyMySQL==0.10.1
+pip install gTTS==2.2.4
+pip install pyttsx3==2.90
+pip install requests==2.27.1

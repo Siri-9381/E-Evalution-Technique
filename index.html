@@ -1,0 +1,56 @@
+{% extends "shared/base.html" %}
+{% block title %}Voice Exam System – Home{% endblock %}
+{% block body %}
+<style>
+  body { background: linear-gradient(135deg,#1e293b 0%,#2563eb 50%,#7c3aed 100%); min-height:100vh; }
+  .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; }
+  .hero-card { background:rgba(255,255,255,.96); border-radius:24px; padding:56px 48px;
+               box-shadow:0 20px 60px rgba(0,0,0,.3); text-align:center; max-width:560px; width:90%; }
+  .hero-icon { font-size:4rem; margin-bottom:20px; }
+  .hero h1 { font-size:2rem; font-weight:800; color:#1e293b; margin-bottom:8px; }
+  .hero p  { color:#64748b; font-size:1.1rem; margin-bottom:36px; }
+  .login-btn { display:flex; flex-direction:column; align-items:center; justify-content:center;
+               width:100%; padding:18px; border-radius:16px; font-size:1.15rem; font-weight:700;
+               text-decoration:none; border:none; cursor:pointer; transition:transform .2s,box-shadow .2s; }
+  .login-btn:hover { transform:translateY(-3px); box-shadow:0 8px 24px rgba(0,0,0,.2); }
+  .login-btn .icon { font-size:2rem; margin-bottom:6px; }
+  .login-btn .label { font-size:1.1rem; }
+  .login-btn .sub   { font-size:.8rem; opacity:.8; margin-top:2px; }
+  .admin-btn   { background:linear-gradient(135deg,#1e293b,#2563eb); color:#fff; }
+  .student-btn { background:linear-gradient(135deg,#16a34a,#0891b2); color:#fff; }
+  .features { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:28px; }
+  .feat-badge { background:#f1f5f9; color:#1e293b; padding:8px 14px; border-radius:50px;
+                font-size:.8rem; font-weight:600; display:flex; align-items:center; gap:6px; }
+</style>
+<div class="hero">
+  <div class="hero-card">
+    <div class="hero-icon">🎓</div>
+    <h1>Accessible Voice-Based<br>Examination System</h1>
+    <p>Empowering every student with voice-guided, keyboard-accessible MCQ examinations.</p>
+
+    <div class="row g-3 mb-4">
+      <div class="col-6">
+        <a href="/admin/login" class="login-btn admin-btn">
+          <span class="icon">🛡️</span>
+          <span class="label">Admin Login</span>
+          <span class="sub">Manage students &amp; questions</span>
+        </a>
+      </div>
+      <div class="col-6">
+        <a href="/student/login" class="login-btn student-btn">
+          <span class="icon">🎧</span>
+          <span class="label">Student Login</span>
+          <span class="sub">Voice-guided examination</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="features">
+      <span class="feat-badge">🔊 Text-to-Speech</span>
+      <span class="feat-badge">⌨️ Keyboard A/B/C/D</span>
+      <span class="feat-badge">♿ Accessible Design</span>
+      <span class="feat-badge">🔒 Secure &amp; Safe</span>
+    </div>
+  </div>
+</div>
+{% endblock %}
